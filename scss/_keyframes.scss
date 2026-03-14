@@ -1,0 +1,92 @@
+@keyframes rotateTitle {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes rotateCircle {
+  0% {
+    transform: scale(1) rotate(0);
+    left: 0;
+  }
+  25% {
+    transform: scale(1.15) rotate(90deg);
+    left: 80px;
+    top: 44px;
+  }
+  50% {
+    transform: scale(1.4) rotate(180deg);
+    left: 180px;
+    top: 90px;
+  }
+  75% {
+    transform: scale(1.15) rotate(270deg);
+    left: 80px;
+    top: 44px;
+  }
+  100% {
+    transform: scale(1) rotate(360deg);
+    left: 0;
+  }
+}
+
+@keyframes rotateTitle {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes bounceArrow {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+
+  50% {
+    transform: translateX(8px);
+  }
+}
+
+@keyframes moveBallLeft {
+  0%,
+  50% {
+    transform: rotate(0) translateX(0);
+  }
+
+  100% {
+    transform: rotate(30deg) translateX(-35px);
+  }
+}
+
+@keyframes moveBallRight {
+  0%,
+  50% {
+    transform: rotate(0) translateX(0);
+  }
+
+  100% {
+    transform: rotate(-30deg) translateX(35px);
+  }
+}
+
+@keyframes moveShadowLeft {
+  0%,
+  50% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-35px);
+  }
+}
+
+@keyframes moveShadowRight {
+  0%,
+  50% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(35px);
+  }
+}
